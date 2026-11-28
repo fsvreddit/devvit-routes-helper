@@ -1,0 +1,39 @@
+{
+    "name": "devvit-routes-helper",
+    "type": "module",
+    "version": "0.0.2",
+    "description": "Routes helper for Devvit Web. Define Hono routes and validate routes against devvit.json.",
+    "main": "dist/index.js",
+    "scripts": {
+        "test": "npm run test:unit",
+        "test:unit": "vitest --run",
+        "lint": "eslint . --ext .ts",
+        "build": "tsc --project tsconfig.build.json",
+        "prepare": "npm run build"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/fsvreddit/devvit-routes-helper.git"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "author": "fsv",
+    "license": "BSD-3-Clause",
+    "dependencies": {
+        "hono": "^4.12.30"
+    },
+    "devDependencies": {
+        "@fsvreddit/eslint-config": "^0.1.1",
+        "eslint": "^10.0.2",
+        "typescript": "^6.0.2"
+    },
+    "peerDependencies": {
+        "@devvit/shared-types": "^0.15.0",
+        "@devvit/web": "^0.15.0"
+    },
+    "keywords": [
+        "reddit",
+        "devvit"
+    ]
+}
