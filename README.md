@@ -1,6 +1,6 @@
 This package allows you to define routes for Devvit Web apps in a structure that can then be validated against your devvit.json file.
 
-A provided helper function then registers those routes with a Hono instance, and a validator can be used in your testing suite to 
+A provided helper function then registers those routes with a Hono instance, and a validator can be used in your testing suite to check that your devvit.json and configured routes are compatible.
 
 Example route configuration:
 
