@@ -42,7 +42,7 @@ const port = getServerPort();
 server.listen(port);
 ```
 
-Finally, a `validateTriggerRoutes` function is provided that takes your routes configuration and your devvit.json file, and returns an array of strings - empty if there are no detected anomalies. You can use that with any testing framework with a suitable assert/expect. For example here's a Vitest example:
+Finally, a `validateTriggerRoutes` function is provided that takes your routes configuration and your devvit.json file, and returns an array of strings - empty if there are no detected anomalies. You can use that with any testing framework with a suitable assert/expect. Here's a Vitest example:
 
 ```ts
 import { assert, test } from "vitest";
