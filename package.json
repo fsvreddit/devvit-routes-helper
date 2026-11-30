@@ -1,7 +1,7 @@
 {
     "name": "devvit-routes-helper",
     "type": "module",
-    "version": "0.0.3",
+    "version": "0.0.4",
     "description": "Routes helper for Devvit Web. Define Hono routes and validate routes against devvit.json.",
     "main": "dist/index.js",
     "scripts": {

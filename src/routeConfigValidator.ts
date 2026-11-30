@@ -244,11 +244,14 @@ function validateExternalEndpointRoutes (externalEndpointRoutes: ExternalEndpoin
 
     const seenExternalEndpointRoutes = new Set<string>();
     for (const route of externalEndpointRoutes) {
-        if (seenExternalEndpointRoutes.has(route.path)) {
-            errors.push(`Duplicate external endpoint route for '${route.path}'`);
-            continue;
+        const methods = typeof route.method === "string" ? [route.method] : route.method;
+        for (const method of methods) {
+            if (seenExternalEndpointRoutes.has(`${method}:${route.path}`)) {
+                errors.push(`Duplicate external endpoint route for ${method} '${route.path}'`);
+                continue;
+            }
+            seenExternalEndpointRoutes.add(`${method}:${route.path}`);
         }
-        seenExternalEndpointRoutes.add(route.path);
 
         if (!externalPathRegex.test(route.path)) {
             errors.push(`External endpoint route for path '${route.path}' has an invalid path`);
